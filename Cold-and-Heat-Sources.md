@@ -1,4 +1,4 @@
-# StanleyTemperature config: Temperature Effects Explained
+# StanleyLibConfig: Temperature Effects Explained
 
 This guide explains how various game elements affect your temperature, categorized by those that **increase** (heat) or **decrease** (cool) your temperature.
 
@@ -44,4 +44,26 @@ This guide explains how various game elements affect your temperature, categoriz
 
 ### Biomes
 - **Taiga:** -0.1
-- **Sw
+- **Swamp Land:** -1.0
+- **Forest:** -0.015
+- **Caatinga:** -0.01
+
+### Seasons
+- **Winter:** -0.05
+
+### Snowball Effects
+- **Snowball:** -0.01 per effect
+
+### Life Effects
+- **Penalization per missing heart:** -1.0 for every 2 hearts
+
+---
+
+## 🛡️ Leather Protection
+- **Leather Protection Percentage:** Reduces temperature effects by **1%**.
+
+---
+
+## Notes
+- Effects stack with other influences such as biomes, weather, and items.
+- Managing temperature is crucial for maintaining optimal player status!
